@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YouTuber Server Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>YouTuber Server Finder</h1>
+    <p class="hint">Yalnızca içerik üreticisinin herkese açık olarak paylaştığı Roblox sunucu bağlantılarını kaydeder ve bulur.</p>
+
+    <section>
+      <label for="search">YouTuber adıyla ara</label>
+      <input id="search" type="search" placeholder="Örn. Roblox YouTube">
+      <div id="results" class="results" aria-live="polite"></div>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>Paylaşılmış bağlantı ekle</h2>
+      <label for="creator">YouTuber / içerik üreticisi</label>
+      <input id="creator" type="text" maxlength="60" placeholder="Kanal veya kullanıcı adı">
+      <label for="url">Resmî Roblox sunucu / oyun bağlantısı</label>
+      <input id="url" type="url" placeholder="https://www.roblox.com/games/...">
+      <button id="save">Bağlantıyı kaydet</button>
+      <p id="status" class="status" role="status"></p>
+    </section>
+    <footer>Bu eklenti oyuncuların gizli veya canlı konumunu takip etmez. Yalnızca içerik üreticisinin kendisinin paylaştığı bağlantıları kullan.</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
